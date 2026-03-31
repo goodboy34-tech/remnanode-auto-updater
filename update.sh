@@ -18,6 +18,6 @@ echo "--- [3/3] Updating Xray Core to Option 2 ---"
 # Input sequence:
 # 2 = Select 2nd version in menu
 # n = Do NOT keep backup file
-printf "2\nn\n" | sudo remnanode core-update
+printf "1\nn\n" | sudo remnanode core-update
 
 echo "✅ Automation finished!"
